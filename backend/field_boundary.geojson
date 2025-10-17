@@ -1,0 +1,21 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": { "field_id": "Farm001" },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [78.380, 17.530],
+                        [78.400, 17.530],
+                        [78.400, 17.550],
+                        [78.380, 17.550],
+                        [78.380, 17.530]
+                    ]
+                ]
+            }
+        }
+    ]
+}
